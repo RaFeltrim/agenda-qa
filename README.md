@@ -1,6 +1,6 @@
 # Agenda QA - Sistema de Gestão de Reuniões
 
-> **Template Foursys** — Modelo de referência para projetos internos de QA.
+> **Template público de Rafael Feltrim** — Modelo de referência para projetos de QA.
 
 ![Status](https://img.shields.io/badge/status-template-blue)
 ![Build](https://img.shields.io/badge/build-passing-brightgreen)
@@ -318,7 +318,7 @@ Principais pendências:
 
 ## 📄 Licença
 
-Projeto interno - Todos os direitos reservados.
+MIT — veja [LICENSE](LICENSE).
 
 ---
 
